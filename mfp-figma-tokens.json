@@ -1,0 +1,271 @@
+{
+  "global": {
+    "color": {
+      "brand": {
+        "primary": {
+          "value": "#0066EE",
+          "type": "color",
+          "description": "Primary brand blue"
+        },
+        "secondary": {
+          "value": "#2583FF",
+          "type": "color",
+          "description": "Secondary brand blue"
+        },
+        "tertiary": {
+          "value": "#36C682",
+          "type": "color",
+          "description": "Brand green, positive data viz"
+        },
+        "ghost": {
+          "value": "rgba(184, 213, 249, 0.40)",
+          "type": "color",
+          "description": "Translucent brand blue, slider track"
+        },
+        "gradient-purple": {
+          "value": "#9386E9",
+          "type": "color",
+          "description": "Positive symptom gradient stop 2"
+        }
+      },
+      "bg": {
+        "brand": { "value": "#0066EE", "type": "color" },
+        "brand-secondary": { "value": "#B8D5F9", "type": "color" },
+        "brand-range-1": { "value": "#E3F4FF", "type": "color", "description": "Light blue tonal bg" },
+        "surface": { "value": "#F5F5F7", "type": "color" },
+        "surface-secondary-inverse": { "value": "#141F2B", "type": "color", "description": "Dark navy, toast bg" },
+        "midground-1": { "value": "#F6F6F8", "type": "color", "description": "Skeleton/placeholder bg" },
+        "neutral": { "value": "#EBEBF0", "type": "color", "description": "Grid lines, bar track" },
+        "premium": { "value": "#F5D78E", "type": "color" },
+        "premium-plus": { "value": "#C4B5E0", "type": "color" },
+        "success": { "value": "#A8DDB5", "type": "color" },
+        "warning": { "value": "#E8D08A", "type": "color" },
+        "danger": { "value": "#F4AAAA", "type": "color" },
+        "info": { "value": "#ADADB8", "type": "color" },
+        "action": { "value": "#B3C9F5", "type": "color" }
+      },
+      "content": {
+        "primary": { "value": "#000000", "type": "color" },
+        "secondary": { "value": "#6C6C70", "type": "color" },
+        "tertiary": { "value": "#3E4956", "type": "color", "description": "Axis labels, muted text" },
+        "inverse": { "value": "#FFFFFF", "type": "color" },
+        "on-secondary": { "value": "#053F8A", "type": "color", "description": "Dark blue on light blue bg" }
+      },
+      "border": {
+        "default": { "value": "#EBEBF0", "type": "color" },
+        "inverse": { "value": "#2A3747", "type": "color", "description": "Dark border for inverse surfaces" }
+      },
+      "macro": {
+        "carbs": { "value": "#2BB9B0", "type": "color" },
+        "fat": { "value": "#6C0C8E", "type": "color" },
+        "protein": { "value": "#FEB13D", "type": "color" }
+      },
+      "gradient": {
+        "negative-start": { "value": "#FDD7CA", "type": "color" },
+        "negative-end": { "value": "#F0754C", "type": "color" }
+      }
+    },
+
+    "spacing": {
+      "xxs": { "value": "2", "type": "spacing" },
+      "xs":  { "value": "4", "type": "spacing" },
+      "sm":  { "value": "8", "type": "spacing" },
+      "md":  { "value": "12", "type": "spacing" },
+      "lg":  { "value": "16", "type": "spacing" },
+      "xl":  { "value": "24", "type": "spacing" },
+      "xxl": { "value": "32", "type": "spacing" }
+    },
+
+    "padding": {
+      "xxs": { "value": "2", "type": "spacing" },
+      "xs":  { "value": "4", "type": "spacing" },
+      "sm":  { "value": "8", "type": "spacing" },
+      "md":  { "value": "12", "type": "spacing" },
+      "lg":  { "value": "16", "type": "spacing" },
+      "xl":  { "value": "24", "type": "spacing" },
+      "xxl": { "value": "32", "type": "spacing" }
+    },
+
+    "borderRadius": {
+      "xxs":  { "value": "2", "type": "borderRadius" },
+      "xs":   { "value": "4", "type": "borderRadius" },
+      "sm":   { "value": "8", "type": "borderRadius" },
+      "md":   { "value": "12", "type": "borderRadius" },
+      "lg":   { "value": "16", "type": "borderRadius" },
+      "xl":   { "value": "24", "type": "borderRadius" },
+      "xxl":  { "value": "32", "type": "borderRadius" },
+      "full": { "value": "9999", "type": "borderRadius", "description": "Pill shape" }
+    },
+
+    "borderWidth": {
+      "default":  { "value": "0.5", "type": "borderWidth", "description": "Resting states" },
+      "selected": { "value": "2", "type": "borderWidth", "description": "Active/focused states" }
+    },
+
+    "fontFamilies": {
+      "display-ios":      { "value": "SF Pro Display", "type": "fontFamilies" },
+      "text-ios":         { "value": "SF Pro Text", "type": "fontFamilies" },
+      "display-android":  { "value": "Inter", "type": "fontFamilies" },
+      "text-android":     { "value": "Inter", "type": "fontFamilies" }
+    },
+
+    "fontSize": {
+      "display-large":      { "value": "48", "type": "fontSize" },
+      "display-small":      { "value": "34", "type": "fontSize" },
+      "heading-page":       { "value": "28", "type": "fontSize" },
+      "heading-section":    { "value": "20", "type": "fontSize" },
+      "body-base":          { "value": "16", "type": "fontSize" },
+      "body-base-title":    { "value": "16", "type": "fontSize" },
+      "body-small":         { "value": "14", "type": "fontSize" },
+      "body-small-title":   { "value": "14", "type": "fontSize" },
+      "label-label":        { "value": "12", "type": "fontSize" },
+      "label-label-title":  { "value": "12", "type": "fontSize" }
+    },
+
+    "fontWeights": {
+      "regular":   { "value": "Regular", "type": "fontWeights" },
+      "medium":    { "value": "Medium", "type": "fontWeights" },
+      "semi-bold": { "value": "SemiBold", "type": "fontWeights" },
+      "bold":      { "value": "Bold", "type": "fontWeights" }
+    },
+
+    "lineHeights": {
+      "display-large":     { "value": "58", "type": "lineHeights" },
+      "display-small":     { "value": "41", "type": "lineHeights" },
+      "heading-page":      { "value": "34", "type": "lineHeights" },
+      "heading-section":   { "value": "24", "type": "lineHeights" },
+      "body-base":         { "value": "24", "type": "lineHeights" },
+      "body-base-title":   { "value": "24", "type": "lineHeights" },
+      "body-small":        { "value": "21", "type": "lineHeights" },
+      "body-small-title":  { "value": "21", "type": "lineHeights" },
+      "label-label":       { "value": "18", "type": "lineHeights" },
+      "label-label-title": { "value": "18", "type": "lineHeights" }
+    },
+
+    "letterSpacing": {
+      "display-large":     { "value": "0", "type": "letterSpacing" },
+      "display-small":     { "value": "0", "type": "letterSpacing" },
+      "heading-page":      { "value": "0.5%", "type": "letterSpacing" },
+      "heading-section":   { "value": "0", "type": "letterSpacing" },
+      "body-base":         { "value": "-0.5%", "type": "letterSpacing" },
+      "body-base-title":   { "value": "0.5%", "type": "letterSpacing" },
+      "body-small":        { "value": "1%", "type": "letterSpacing" },
+      "body-small-title":  { "value": "1.25%", "type": "letterSpacing" },
+      "label-label":       { "value": "1.5%", "type": "letterSpacing" },
+      "label-label-title": { "value": "2%", "type": "letterSpacing" }
+    },
+
+    "typography": {
+      "display-large": {
+        "value": {
+          "fontFamily": "{fontFamilies.display-ios}",
+          "fontWeight": "{fontWeights.bold}",
+          "fontSize": "{fontSize.display-large}",
+          "lineHeight": "{lineHeights.display-large}",
+          "letterSpacing": "{letterSpacing.display-large}"
+        },
+        "type": "typography",
+        "description": "Splash screens — iOS LargeTitle"
+      },
+      "display-small": {
+        "value": {
+          "fontFamily": "{fontFamilies.display-ios}",
+          "fontWeight": "{fontWeights.bold}",
+          "fontSize": "{fontSize.display-small}",
+          "lineHeight": "{lineHeights.display-small}",
+          "letterSpacing": "{letterSpacing.display-small}"
+        },
+        "type": "typography",
+        "description": "High-emphasis content — iOS LargeTitle"
+      },
+      "heading-page": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.semi-bold}",
+          "fontSize": "{fontSize.heading-page}",
+          "lineHeight": "{lineHeights.heading-page}",
+          "letterSpacing": "{letterSpacing.heading-page}"
+        },
+        "type": "typography",
+        "description": "Nav-level page title — iOS Title1"
+      },
+      "heading-section": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.semi-bold}",
+          "fontSize": "{fontSize.heading-section}",
+          "lineHeight": "{lineHeights.heading-section}",
+          "letterSpacing": "{letterSpacing.heading-section}"
+        },
+        "type": "typography",
+        "description": "Section title — iOS Title3"
+      },
+      "body-base": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.regular}",
+          "fontSize": "{fontSize.body-base}",
+          "lineHeight": "{lineHeights.body-base}",
+          "letterSpacing": "{letterSpacing.body-base}"
+        },
+        "type": "typography",
+        "description": "Paragraphs — iOS Body"
+      },
+      "body-base-title": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.semi-bold}",
+          "fontSize": "{fontSize.body-base-title}",
+          "lineHeight": "{lineHeights.body-base-title}",
+          "letterSpacing": "{letterSpacing.body-base-title}"
+        },
+        "type": "typography",
+        "description": "Card title — iOS Body"
+      },
+      "body-small": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.regular}",
+          "fontSize": "{fontSize.body-small}",
+          "lineHeight": "{lineHeights.body-small}",
+          "letterSpacing": "{letterSpacing.body-small}"
+        },
+        "type": "typography",
+        "description": "Descriptions — iOS Subheadline"
+      },
+      "body-small-title": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.semi-bold}",
+          "fontSize": "{fontSize.body-small-title}",
+          "lineHeight": "{lineHeights.body-small-title}",
+          "letterSpacing": "{letterSpacing.body-small-title}"
+        },
+        "type": "typography",
+        "description": "Page title small — iOS Subheadline"
+      },
+      "label-label": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.regular}",
+          "fontSize": "{fontSize.label-label}",
+          "lineHeight": "{lineHeights.label-label}",
+          "letterSpacing": "{letterSpacing.label-label}"
+        },
+        "type": "typography",
+        "description": "Labels — iOS Footnote"
+      },
+      "label-label-title": {
+        "value": {
+          "fontFamily": "{fontFamilies.text-ios}",
+          "fontWeight": "{fontWeights.semi-bold}",
+          "fontSize": "{fontSize.label-label-title}",
+          "lineHeight": "{lineHeights.label-label-title}",
+          "letterSpacing": "{letterSpacing.label-label-title}"
+        },
+        "type": "typography",
+        "description": "Labels bold — iOS Footnote"
+      }
+    }
+  }
+}
